@@ -1,3 +1,3 @@
 # Welcome to the S-Sharp wiki!
-![logo](https://amin-ahmed23.imgbb.com/)
+![logo](https://ibb.co/WV925V7)
 **S-sharp**
